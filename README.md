@@ -1,3 +1,5 @@
-# tweakframe: установщики
+# tweakframe Releases
 
-Скачать последнюю версию: https://tweakframe.vercel.app/download/
+Official installers and auto-update files for **tweakframe** — https://tweakframe.vercel.app
+
+© 2026 Salih Adyrbekov. All rights reserved. See [LICENSE](./LICENSE).
